@@ -1,0 +1,1 @@
+* [ORACLE SQL STATEMENT](https://github.com/Sumate208/train-project/wiki/ORACLE-SQL-Statement)
