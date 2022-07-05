@@ -14,7 +14,7 @@ CREATE SEQUENCE name_seq
   INCREMENT BY number
   CACHE number;
 ```
-<hr> 🆕 
+<hr>
 
 > เชื่อม SEQUENCE นับเลขเข้ากับ COLUMN
 ```
@@ -46,4 +46,12 @@ END;
 ```
 INSERT INTO "database"."column" (column-name, column-name) 
 VALUES ('value for column 1', 'value for column 2')
+```
+
+<hr>
+
+> เพิ่มข้อมูลลง TABLE TIMESTAMP + เวลา
+```
+INSERT INTO OTP(OTP,START_DATE,END_DATE) 
+VALUES('123456',CURRENT_TIMESTAMP,CURRENT_TIMESTAMP+interval '15' minute)
 ```
