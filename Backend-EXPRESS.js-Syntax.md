@@ -32,3 +32,12 @@ async function run(){
 
 run()
 ```
+
+<hr>
+> Execute insert
+
+```
+await conn.execute(`INSERT INTO USERS(FIRST_NAME, LAST_NAME, ID_CARD, MOBILE, AGENCY) VALUES(:v1, :v2, :v3, :v4, :v5)`,
+{v1:first_name, v2:last_name, v3:id_card, v4:mobile, v5:agency},
+{autoCommit:true})
+```
